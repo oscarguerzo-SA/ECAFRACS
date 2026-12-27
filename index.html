@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Knowledge Base</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form id="login">
+    <h1>Knowledge Base</h1>
+    <label>Username <input name="user" autocomplete="username" required></label>
+    <label>Password <input name="pass" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Log in</button>
+    <p id="msg" role="status"></p>
+  </form>
+  <div id="app" hidden>
+  <header>
+    <div>
+      <h1>SA Support Knowledge Base</h1>
+      <p>Rain Tier 1 quick reference · compiled from training transcripts dated 27 December 2026 · internal use</p>
+    </div>
+    <input id="search" type="search" placeholder="Search, e.g. refund, tower, verification" aria-label="Search articles">
+    <button id="lock" type="button">Log out</button>
+  </header>
+  <div class="layout">
+    <nav id="nav" aria-label="Categories"></nav>
+    <main>
+      <p class="notice">These notes come from transcribed coaching sessions. Confirm with your Team Leader and the Learning Hub before relying on a price, timeframe or policy. Do not add customer details to this site.</p>
+      <p id="count" role="status"></p>
+      <div id="articles"></div>
+      <noscript><p>Turn on JavaScript to view the articles.</p></noscript>
+    </main>
+  </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
