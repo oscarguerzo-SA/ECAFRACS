@@ -45,3 +45,6 @@ pre { white-space: pre-wrap; padding: 12px; border: 1px dashed var(--line); bord
 #login input { display: block; width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
 #login button, #lock { padding: 10px 14px; border: 0; border-radius: 8px; background: var(--accent); color: var(--card); cursor: pointer; }
 #msg { margin: 0; min-height: 1.5em; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.alert { color: #d9364f; text-decoration: underline; }
